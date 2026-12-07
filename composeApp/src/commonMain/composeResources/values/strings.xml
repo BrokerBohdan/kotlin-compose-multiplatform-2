@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8" ?>
+
+<resources>
+    <string name="language">Language</string>
+    <string name="screen">Switch screen</string>
+    <string name="todo">Implement this screen</string>
+    
+    <string name="profile_bio">Passionate about technology, photography and traveling. Always looking for new adventures!</string>
+    <string name="profile_posts">Posts</string>
+    <string name="profile_followers">Followers</string> 
+    <string name="profile_following">Following</string>
+    <string name="caller_name">Alex Morgan</string>
+    <string name="caller_status">Calling...</string>
+    <string name="caller_mute">Mute</string>
+    <string name="caller_end">End call</string>
+    <string name="caller_speaker">Speaker</string>
+    <string name="caller_mute_description">Mute microphone</string>
+    <string name="caller_end_description">End call</string>
+    <string name="caller_speaker_description">Turn on speaker</string>
+
+
+</resources>

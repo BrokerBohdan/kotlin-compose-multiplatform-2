@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<resources>
+    <string name="language">Мова</string>
+    <string name="screen">Змінити екран</string>
+    <string name="todo">Реалізуйте цей екран</string>
+    
+    <string name="profile_bio">Захоплююся технологіями, фотографією та подорожами. Завжди відкритий до нових пригод!</string>
+    <string name="profile_posts">Публікації</string>
+    <string name="profile_followers">Підписники</string>
+    <string name="profile_following">Підписки</string>
+    <string name="caller_name">Олександр Мороз</string>
+    <string name="caller_status">Виклик...</string>
+    <string name="caller_mute">Мікрофон</string>
+    <string name="caller_end">Завершити</string>
+    <string name="caller_speaker">Динамік</string>
+    <string name="caller_mute_description">Вимкнути мікрофон</string>
+    <string name="caller_end_description">Завершити дзвінок</string>
+    <string name="caller_speaker_description">Увімкнути гучний зв'язок</string>
+
+</resources>
